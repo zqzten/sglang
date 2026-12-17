@@ -1,0 +1,30 @@
+python/sglang/srt/model_executor/runner_backend_utils/breakable_cuda_graph/__init__.py
+  s_7c820899507ad8::t_0130d50bf1d5a7 9,28
+python/sglang/srt/models/bailing_moe_v3.py
+  s_7c820899507ad8::t_bbd79b35176dad 30-31,41-44,103-111
+  s_7c820899507ad8::t_7f3c9fd4c19481 2048-2109
+  s_7c820899507ad8::t_4c308bd166f5a9 2013-2024
+python/sglang/srt/model_executor/runner_backend_utils/breakable_cuda_graph/context.py
+  s_7c820899507ad8::t_bc92abeba86fb7 54-66
+test/registered/unit/models/test_bailing_moe_v3_prefill_graph_mla_break.py
+  s_7c820899507ad8::t_c00ee5e8e70d16 87,126
+  s_7c820899507ad8::t_a5f8efd80283e3 1-30,33,40-75,79-86,88-100,102-125,127-144,146-147,149-152,154-155,157-161,163-165,167-201
+  s_7c820899507ad8::t_a0cc5caa0b9e34 101,145,148,153,156,162,166
+  s_7c820899507ad8::t_99ca56368e6d88 31-32,34-39,76-78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "3aa1ed0036935ec33f5887a978288b3779c098ca",
+  "prompts": {},
+  "sessions": {
+    "s_7c820899507ad8": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "ec020ac1-600c-4545-b872-1263c468a5c8",
+        "model": "unknown"
+      },
+      "human_author": "Zach Zhu <zzqshu@126.com>"
+    }
+  }
+}
